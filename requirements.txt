@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+transformers
+torch
+streamlit
+requests
+sqlalchemy
+python-jose
+passlib
+bcrypt
